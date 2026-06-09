@@ -1,0 +1,21 @@
+# Binários compilados
+mutualExclusion
+soma
+exemplo1
+exemplo2
+exemplo3
+exemplo4
+exemplo5
+exemploDetach
+exemploDetach2
+
+# Arquivos objeto e temporários
+*.o
+*~
+*#
+
+# Extratos gerados em tempo de execução
+extratos/
+
+# Metadados do Windows (Zone.Identifier)
+*:Zone.Identifier
